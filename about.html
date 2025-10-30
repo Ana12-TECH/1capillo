@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(#6C8A2B, #C5D46E, #F9F5A6); /* Olive to soft yellow romantic gradient */
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    /* NAVIGATION */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 50px;
+      background-color: #2F4E2A; /* Deep olive green */
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+    }
+
+    .logo h2 {
+      font-size: 30px;
+      font-weight: bold;
+      color: #F7D64B; /* Golden yellow */
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+    }
+
+    nav ul li {
+      margin: 0 15px;
+    }
+
+    nav ul a {
+      text-decoration: none;
+      color: #F7D64B;
+      font-weight: bold;
+      padding: 8px 16px;
+      border-radius: 5px;
+      transition: 0.3s;
+    }
+
+    nav ul a:hover {
+      background-color: #F7D64B;
+      color: #2F4E2A;
+    }
+
+    /* TITLE */
+    .section-title {
+      text-align: center;
+      font-size: 48px;
+      color: #2F4E2A;
+      margin: 40px 0 30px 0;
+      font-weight: 700;
+      text-shadow: 2px 2px 10px rgba(247, 214, 75, 0.7);
+    }
+
+    /* CHARACTER CARDS */
+    .character-section {
+      background-color: rgba(255,255,255,0.28);
+      border-left: 8px solid #F7D64B;
+      border-radius: 10px;
+      width: 80%;
+      margin: 15px auto;
+      display: flex;
+      align-items: center;
+      padding: 20px;
+      backdrop-filter: blur(6px);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    }
+
+    .character-info h3 {
+      font-size: 24px;
+      color: #2F4E2A; /* Deep olive for names */
+      font-weight: 700;
+      margin-bottom: 8px;
+      text-shadow: 1px 1px 5px rgba(247, 214, 75, 0.7);
+    }
+
+    .character-info p {
+      font-size: 18px;
+      color: #3B4E22; /* Olive tone for text */
+      text-align: justify;
+      line-height: 1.6;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 800px) {
+      .character-section {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .character-info p {
+        font-size: 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="logo">
+      <h2>She's Dating the Gangster</h2>
+    </div>
+    <ul>
+      <li><a href="index.html">HOME</a></li>
+      <li><a href="about.html">ABOUT</a></li>
+      <li><a href="gallery.html">GALLERY</a></li>
+    </ul>
+  </nav>
+
+  <h1 class="section-title">Characters</h1>
+
+  <div class="character-section">
+    <div class="character-info">
+      <h3>Athena Dizon</h3>
+      <p>A simple, sweet, and strong-willed girl who unexpectedly becomes part of a fake-dating deal—but ends up falling for someone she never planned to love.</p>
+    </div>
+  </div>
+
+  <div class="character-section">
+    <div class="character-info">
+      <h3>Kenji delos Reyes</h3>
+      <p>A misunderstood campus “gangster” with a tough exterior, hiding deep pain and a heart that loves fiercely and forever.</p>
+    </div>
+  </div>
+
+  <div class="character-section">
+    <div class="character-info">
+      <h3>Lucas</h3>
+      <p>Gentle, caring, and loyal—Lucas represents quiet love and devotion, proving that kindness can be strength.</p>
+    </div>
+  </div>
+
+  <div class="character-section">
+    <div class="character-info">
+      <h3>Abigail</h3>
+      <p>Kenji’s first love, whose memory shapes his journey. Her presence influences the emotional battles he faces.</p>
+    </div>
+  </div>
+
+  <div class="character-section">
+    <div class="character-info">
+      <h3>Sara</h3>
+      <p>Athena’s supportive friend, always offering warmth, humor, and honesty as love and fate unfold.</p>
+    </div>
+  </div>
+
+</body>
+</html>
+

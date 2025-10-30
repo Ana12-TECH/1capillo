@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta-name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>She's Dating the Gangster | Home</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@400;600;700&display=swap');
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      display: flex;
+      flex-direction: column;
+      width: 100%;
+      height: 100vh;
+      background-color: #FFF7CC; /* warm creamy yellow like the poster */
+    }
+
+    /* NAVIGATION */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 50px;
+      background-color: #2F4E2A; /* deep olive green */
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+    }
+
+    .logo-container h2 {
+      font-size: 32px;
+      font-weight: bold;
+      color: #F7D64B; /* golden yellow accent */
+      letter-spacing: 1px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+    }
+
+    nav ul li {
+      margin: 0 10px;
+      font-size: 20px;
+    }
+
+    nav ul a {
+      text-decoration: none;
+      color: #F7D64B;
+      font-weight: 600;
+      padding: 10px 18px;
+      border-radius: 5px;
+      transition: 0.3s;
+    }
+
+    nav ul a:hover {
+      background-color: #F7D64B;
+      color: #2F4E2A;
+    }
+
+    /* SECTION */
+    .about-section {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 60px;
+      margin-left: 40px;
+    }
+
+    .details {
+      flex: 1;
+      padding-right: 200px;
+    }
+
+    h1 {
+      font-family: 'Pacifico', cursive;
+      font-size: 65px;
+      color: #2F4E2A; /* deep olive green */
+      text-shadow: 2px 2px 7px rgba(247, 214, 75, 0.6); /* warm gold glow */
+      margin-bottom: 15px;
+    }
+
+    p {
+      font-size: 17px;
+      line-height: 1.8;
+      color: #3B4E22; /* olive text */
+      text-align: justify;
+    }
+
+    .about-image img {
+      max-width: 350px;
+      border-radius: 10px;
+      box-shadow: 0 5px 14px rgba(0, 0, 0, 0.2);
+    }
+
+    /* RESPONSIVE */
+    @media(max-width: 900px){
+      .about-section{
+        flex-direction: column;
+        padding: 40px 20px;
+        margin-left: 0;
+        text-align: center;
+      }
+
+      .details{
+        padding-right:0;
+      }
+
+      h1{
+        font-size:50px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <nav>
+    <div class="logo-container">
+      <h2>She's Dating the Gangster</h2>
+    </div>
+    <ul>
+      <li><a href="index.html">HOME</a></li>
+      <li><a href="about.html">ABOUT</a></li>
+      <li><a href="gallery.html">GALLERY</a></li>
+    </ul>
+  </nav>
+
+  <section class="about-section">
+    <div class="details">
+      <h1></h1>
+      <p>
+        "She's Dating the Gangster" follows the unforgettable love story of Athena Dizon and Kenji delos Reyes.  
+        What begins as a fake dating setup to help Kenji win back another girl slowly turns into a heartfelt and emotional journey of true love.  
+        Kenji, known as a “gangster” in school, unexpectedly finds comfort, laughter, and sincerity in Athena.  
+        Their feelings grow deeper as they navigate heartbreak, sacrifice, and fate — proving that real love sometimes means letting go and finding each other again at the right time.  
+        Filled with nostalgia, young romance, and iconic moments, this film touches the heart and shows that even the most unexpected beginnings can lead to the most beautiful endings.
+      </p>
+    </div>
+
+    <div class="about-image">
+      <img src="gallery/k4.jpg" alt="She's Dating the Gangster Poster">
+    </div>
+  </section>
+</body>
+</html>
